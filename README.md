@@ -54,7 +54,7 @@ pnpm add env-check-pro zod
 
 ## 🚀 Usage Guide
 
-Create a file where you define and export your validated environment variables (e.g., `src/env.ts`):
+Create a file where you define and export your validated environment variables (for e.g., `src/env.ts`):
 
 ```typescript
 import { validateEnv, z } from 'env-check-pro';
